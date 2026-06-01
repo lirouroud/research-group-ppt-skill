@@ -1,0 +1,4 @@
+interface:
+  display_name: "Research Group PPT"
+  short_description: "Create template-first research decks after outline confirmation"
+  default_prompt: "Use $research-group-ppt to inspect local research materials, prioritize any template PPTX, draft a page-by-page outline, and wait for my confirmation before generating the HTML deck."
